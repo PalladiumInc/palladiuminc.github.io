@@ -1,2 +1,2 @@
 # palladiuminc.github.io
-Sink or Flat Calculator
+Sink or Float Calculator
